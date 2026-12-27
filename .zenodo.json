@@ -1,0 +1,38 @@
+{
+  "title": "Open AI-beleidssjabloon en invoergids voor mkb, zorg en onderwijs (editie 2027)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "<p>Open en praktisch AI-beleidssjabloon met invoergids voor organisaties in het mkb, de zorg en het onderwijs, gemaakt door Newid B.V. in Arnhem.</p><p>Het sjabloon helpt om werkbare afspraken te maken over AI in het dagelijkse werk: welke tools je gebruikt, welke gegevens nooit in een AI-tool gaan, wie controleert, wie eigenaar is en hoe medewerkers leren werken met AI. Erbij horen een checklist en een stappenplan in 30 dagen voor AI-geletterdheid volgens artikel 4 van de AI-verordening (Verordening (EU) 2024/1689, zoals gewijzigd door Verordening (EU) 2026/1744), sectormodules voor mkb, zorg en onderwijs, en uitleg over de SLIM-regeling en de Zvw-doorbraakmiddelen.</p><p>Artikel 4 schrijft geen certificaat voor. Dit sjabloon is geen juridisch advies en geen garantie op naleving van de AI-verordening.</p><p>Meer informatie: <a href=\"https://www.newidconsulting.nl/\">https://www.newidconsulting.nl/</a></p>",
+  "creators": [
+    {
+      "name": "Newid B.V.",
+      "affiliation": "Newid B.V., Arnhem"
+    },
+    {
+      "name": "Thus, Eva",
+      "affiliation": "Newid B.V., Arnhem"
+    }
+  ],
+  "keywords": [
+    "AI-beleid",
+    "AI Act artikel 4",
+    "AI-geletterdheid",
+    "mkb",
+    "zorg",
+    "onderwijs",
+    "organisatieontwikkeling",
+    "Arnhem",
+    "Nederland"
+  ],
+  "license": "cc-by-4.0",
+  "language": "nld",
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.newidconsulting.nl/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    }
+  ]
+}

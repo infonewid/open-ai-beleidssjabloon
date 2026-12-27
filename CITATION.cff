@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Gebruik je dit sjabloon of deze invoergids? Citeer het dan met de gegevens hieronder."
+title: "Open AI-beleidssjabloon en invoergids voor mkb, zorg en onderwijs (editie 2027)"
+type: dataset
+authors:
+  - name: "Newid B.V."
+    website: "https://www.newidconsulting.nl/"
+    city: Arnhem
+    country: NL
+  - given-names: Eva
+    family-names: Thus
+    affiliation: "Newid B.V."
+version: "1.0.0"
+date-released: "2027-01-05"
+license: CC-BY-4.0
+url: "https://www.newidconsulting.nl/"
+abstract: >-
+  Open en praktisch AI-beleidssjabloon met invoergids voor organisaties in
+  het mkb, de zorg en het onderwijs, gemaakt door Newid B.V. in Arnhem. Het
+  sjabloon helpt om werkbare afspraken te maken over AI in het dagelijkse
+  werk: welke tools je gebruikt, welke gegevens nooit in een AI-tool gaan,
+  wie controleert, wie eigenaar is en hoe medewerkers leren werken met AI.
+  Erbij horen een checklist en een stappenplan in 30 dagen voor
+  AI-geletterdheid volgens artikel 4 van de AI-verordening (Verordening (EU)
+  2024/1689, zoals gewijzigd door Verordening (EU) 2026/1744), sectormodules
+  voor mkb, zorg en onderwijs, en uitleg over de SLIM-regeling en de
+  Zvw-doorbraakmiddelen. Artikel 4 schrijft geen certificaat voor. Dit
+  sjabloon is geen juridisch advies en geen garantie op naleving van de
+  AI-verordening.
+keywords:
+  - AI-beleid
+  - AI Act artikel 4
+  - AI-geletterdheid
+  - mkb
+  - zorg
+  - onderwijs
+  - organisatieontwikkeling
+  - Arnhem
+  - Nederland
